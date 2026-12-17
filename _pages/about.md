@@ -20,7 +20,7 @@ I am a first-year PhD candidate at HKUST NLP Group, led by Professor Junxian He.
 ## Academic Background
 
 - **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (HKUST), 2024–Present
-  - HKUST NLP Group
+  - HKUST NLP Group, a research group at the Hong Kong University of Science and Technology
   - Supervisor: Professor Junxian He
 - **B.Eng.**, Shanghai Jiao Tong University (SJTU), 2020–2024
   - Graduated in June 2024
@@ -29,10 +29,10 @@ I am a first-year PhD candidate at HKUST NLP Group, led by Professor Junxian He.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX, February 2025–Present
-- **Research Intern**, Tencent WXG, June 2024–September 2024
+- **Research Intern**, MINIMAX (AI/technology company), February 2025–Present
+- **Research Intern**, Tencent WXG (Division of Tencent), June 2024–September 2024
   - Advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab, June 2023–December 2023
+- **Research Intern**, Shanghai AI Lab (AI research laboratory), June 2023–December 2023
   - Advisor: Prof. Yu Cheng
 
 ## Skills and Research Interests
@@ -77,7 +77,7 @@ I am a first-year PhD candidate at HKUST NLP Group, led by Professor Junxian He.
 
 ## Contact
 
-- Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk)
+- Email: [jliugi@connect.ust.hk](mailto:jliugi@connect.ust.hk) (HKUST email account)
 - GitHub: [Vicent0205](https://github.com/Vicent0205)
-- Google Scholar: [Junteng Liu's Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate)
+- Google Scholar: [Junteng Liu's Google Scholar profile](https://scholar.google.com/citations?hl=en&user=tbK9jl4AAAAJ&view_op=list_works&sortby=pubdate) (publication list sorted by publication date)
 - X (Twitter): [@junteng88716710](https://twitter.com/junteng88716710)
